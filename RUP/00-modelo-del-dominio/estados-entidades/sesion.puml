@@ -1,0 +1,16 @@
+@startuml diagramaestadossesion
+title DIAGRAMA ESTADOS - SESIÓN
+
+state "PROGRAMADA" as Programada
+state "EN CURSO" as EnCurso
+state "CANCELADA" as Cancelada
+state "IMPARTIDA" as Impartida
+
+[*] --> Programada : ConsultarDia()
+Programada --> EnCurso : IniciarSesion()
+Programada --> Cancelada : ConsultarDia[dia.tipo = no lectivo]()
+Programada --> Cancelada : CancelarSesion()
+EnCurso --> Impartida : FinalizarSesion()
+Impartida --> [*]
+Cancelada --> [*]
+@enduml
