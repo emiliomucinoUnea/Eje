@@ -10,10 +10,9 @@ Declaración de las herramientas de inteligencia artificial usadas en el proyect
 
 | Herramienta | Para qué se usó | Artefactos afectados | Revisado por |
 |-|-|-|-|
-| Claude (Anthropic) | Revisión de errores y ortografía, navegación y diseño de portada | [Portada](README.md), [estructura](ESTRUCTURA.md), [RUP](RUP/README.md), [documentación](docs/README.md), [galería](images/README.md) | ⏳ Pendiente |
-
-> [!IMPORTANT]
-> Falta añadir cualquier otro uso anterior de IA por parte del equipo.
+| | | | |
+| | | | |
+| | | | |
 
 <div align="center">
 
